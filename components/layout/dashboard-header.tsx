@@ -12,6 +12,7 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { User } from "lucide-react"
 import { useRouter } from "next/navigation"
+import Link from "next/link"
 
 export function DashboardHeader() {
   const router = useRouter()
@@ -55,10 +56,10 @@ export function DashboardHeader() {
               </DropdownMenuLabel>
               <DropdownMenuSeparator />
               <DropdownMenuItem asChild>
-                <a href="/mypage">マイページ</a>
+                <Link href="/dashboard/mypage">マイページ</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <a href="/settings">設定</a>
+                <Link href="/dashboard/settings">設定</Link>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
               <DropdownMenuItem onClick={handleLogout}>ログアウト</DropdownMenuItem>
